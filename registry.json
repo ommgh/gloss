@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "gloss",
+  "homepage": "https://gloss-ui.vercel.app",
+  "items": [
+    {
+      "name": "gloss",
+      "type": "registry:component",
+      "title": "Gloss",
+      "description": "Raised spot UV varnish for text and buttons, lit by a light that follows the cursor, scroll or phone tilt.",
+      "files": [
+        {
+          "path": "registry/gloss/gloss.tsx",
+          "type": "registry:component",
+          "target": "components/gloss/gloss.tsx"
+        },
+        {
+          "path": "registry/gloss/engine.ts",
+          "type": "registry:component",
+          "target": "components/gloss/engine.ts"
+        },
+        {
+          "path": "registry/gloss/shader.ts",
+          "type": "registry:component",
+          "target": "components/gloss/shader.ts"
+        }
+      ]
+    }
+  ]
+}

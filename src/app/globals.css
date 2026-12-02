@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bone: #f1ede5;
+  --color-paper: #faf8f3;
+  --color-pine: #213f30;
+  --color-lime: #ccff60;
+  --color-ink: #0d1712;
+  --color-muted: #5f6b62;
+  --color-line: #ddd6c8;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  background: var(--color-bone);
+  color: var(--color-ink);
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+  -webkit-text-fill-color: var(--color-ink);
+}
+
+.display {
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+input[type="range"] {
+  accent-color: var(--color-pine);
+}
