@@ -67,7 +67,7 @@ export default function Home() {
           Gloss
         </Gloss>
         <p className="mt-6 max-w-[44ch] text-lg text-balance text-muted">
-          Shiny, raised text and buttons for React, like spot UV on a perfume box.
+          Shiny, raised text and buttons for React, like spot UV on premium packaging.
           They catch the light as you move.
         </p>
         <div className="mt-8 w-full max-w-2xl">

@@ -1,6 +1,6 @@
 # Gloss
 
-Shiny, raised text and buttons for React, like spot UV varnish on a perfume box. They catch the light as you move.
+Shiny, raised text and buttons for React, like spot UV varnish on premium packaging. They catch the light as you move.
 
 **[Try it live →](https://gloss-ui.vercel.app)**
 
