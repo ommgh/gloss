@@ -2,12 +2,12 @@
 
 Shiny, raised text and buttons for React, like spot UV varnish on premium packaging. They catch the light as you move.
 
-**[Try it live →](https://gloss-ui.vercel.app)**
+**[Try it live →](https://gloss.ommishra.in)**
 
 ## Install
 
 ```bash
-npx shadcn@latest add https://gloss-ui.vercel.app/r/gloss.json
+npx shadcn@latest add https://gloss.ommishra.in/r/gloss.json
 ```
 
 Or copy the three files in [`registry/gloss`](registry/gloss) into `components/gloss`. React 18 or newer, no other dependencies.
@@ -54,6 +54,6 @@ bun install
 bun dev
 ```
 
-The site lives in `src/`, the component in `registry/gloss/`. `bun run build` rebuilds the shadcn registry in `public/r/` before building the site. Set `NEXT_PUBLIC_SITE_URL` if you deploy somewhere other than gloss-ui.vercel.app.
+The site lives in `src/`, the component in `registry/gloss/`. `bun run build` rebuilds the shadcn registry in `public/r/` before building the site. Set `NEXT_PUBLIC_SITE_URL` if you deploy somewhere other than gloss.ommishra.in.
 
 Made by [Om Mishra](https://ommishra.in). Born in [Onboarder](https://onboarder.store). MIT licensed.
